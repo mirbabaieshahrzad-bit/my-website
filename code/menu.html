@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.menu {
+    list-style-type: none;
+    background-color: black;
+}
+.menu li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+    padding: 15px;
+}
+.menu li{
+    display: inline-block;
+    padding: 15px;
+}
+.menu li a:hover{
+    background-color: brown;
+}
+.dropdown-style{
+    display: none;
+    position: absolute;
+    background-color: black;
+    margin-top: 10ox;
+}
+.dropdown-style a{
+    display: block;
+}
+.dropdown:hover .dropdown-style{
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <ul class="menu">
+        <li><a href="#">home</a></li>
+        <li><a href="#">contact</a></li>
+        <li class="dropdown"><a href="#">shop</a>
+        <div class="dropdown-style">
+            <a href="#">mobile</a>
+            <a href="#">tablet</a>
+            <a href="#">laptop</a>
+        </div></li>
+        <li><a href="#">aricles</a></li>
+    </ul>
+</body>
+</html>

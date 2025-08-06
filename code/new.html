@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+nav ul ul {
+    display: none;
+}
+
+nav ul {
+    background: #efefef;
+    background: linear-gradient(top,#efefef 0%,#bbbbbb 100%);
+    background: -moz-linear-gradient(top , #efefef 0% ,#bbbbbb 100%);
+    background: -webkit-linear-gradient(top , #efefef 0% ,#bbbbbb 100%);
+    box-shadow: 0px 0px 9px rgba(0 , 0 ,0,15);
+    padding: 0 px 20px;
+    border-radius: 10px;
+    list-style: none;
+    position: relative;
+    display: inline-table;
+}
+nav ul:aftre {
+    content: ""; clear :both;display: block;
+}
+nav ul li{
+    float: left;
+}
+nav ul li:hover a{
+    color: rgb(223, 22, 22);
+
+}
+nav ul li a{
+    display: block ; padding: 25px 40px;
+    color: blue;text-decoration: none;
+}
+nav ul ul{
+    background: green;border-radius: 0px;padding: 0;
+    position: absolute;top:100%
+}
+nav ul ul li{
+    float: none;
+    border-top: 1px solid #6b727c;
+    border-bottom: 1px solid #575f6a;
+    position: relative;
+}
+nav ul ul li a{
+    padding: 15px 40px;
+    color: #fff;
+}
+nav ulul ul a:hover{
+    background: #4b545f;
+}
+    </style>
+</head>
+<body>
+    <nav>
+    <ul>
+        <li><a href="#">home</a></li>
+        <li><a href="#">contact</a>
+        <ul>
+            <li><a href="#">comment</a></li>
+            <li><a href="#">craetors</a></li>
+            <li><a href="#">illustration</a></li>
+        </ul>
+        </li>
+        <li><a href="#">articles</a>
+        <ul>
+            <li><a href="#">webdesigner</a></li>
+            <li><a href="#">user explore</a></li>
+        </ul>
+        </li>
+        <li><a href="#">tutorials</a>
+        <ul>
+            <li><a href="#">text</a></li>
+            <li><a href="#">picture</a></li>
+            <li><a href="#">video</a></li>
+        </ul>
+        </li>
+    </ul>
+</nav>
+</body>
+</html>

@@ -1,0 +1,20 @@
+.text {
+    color: rgb(179, 255, 0);
+    font-size: 30;
+    text-align: center;
+  
+}
+.back{
+    background-color: blueviolet;
+}
+#first {
+    background-color: red;
+}
+.text.back {
+    font-weight: bold;
+    font-size: larger;
+}
+
+#first.text {
+    font-style: bold;
+}
